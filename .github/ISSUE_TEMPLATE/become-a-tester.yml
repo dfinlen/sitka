@@ -1,0 +1,53 @@
+name: Become a tester
+description: Ask to test Sitka's test builds.
+title: "[Tester] "
+labels: ["tester application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Test builds go to a small group of testers. Once you're approved you'll get a GitHub invitation to a private repo with the builds (look in your email or at github.com/notifications). This application is public, so don't put anything private in it.
+  - type: dropdown
+    id: store
+    attributes:
+      label: Where you have The Long Dark
+      options:
+        - Steam
+        - Epic
+        - GOG
+        - Microsoft Store / Game Pass
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: melon
+    attributes:
+      label: Have you used MelonLoader mods before?
+      options:
+        - Yes, I'm comfortable installing them
+        - Once or twice
+        - No, but I'm willing to learn
+    validations:
+      required: true
+  - type: input
+    id: played
+    attributes:
+      label: How do you usually play?
+      description: Modes and difficulty, roughly how many hours.
+      placeholder: Survival on Stalker, a few hundred hours
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you most like to test?
+      placeholder: His first visits and the story. I had a husky for twelve years.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: As a tester
+      options:
+        - label: I'll play test builds on a new save, not on a run I care about.
+          required: true
+        - label: I'll file a test report or bug reports when I play.
+          required: true
+        - label: I won't share the builds or post download links.
+          required: true

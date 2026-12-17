@@ -26,14 +26,15 @@ He is built by a few rules, so ideas that break them will be declined:
 - A real dog: nothing supernatural, and he never narrates.
 
 ## Want to test?
-For now Sitka is out only as **test builds, for testers**: people willing to play on a new save and report back.
-There is no release to play for fun yet. Test builds are on the [Releases](../../releases) page, marked as
-pre-releases. Each one says what is new, what to try, and how to install it.
+For now Sitka is out only as **test builds, for a small group of testers**: people willing to play on a new save
+and report back. There is no release to play for fun yet.
 
-1. Read the release notes and install the build as they say.
-2. **Start a new save.** He can die, for good on that save, and a test build can have bugs. Do not try it on a run
-   you care about.
-3. Play. Then [file a test report](../../issues/new?template=test-report.yml): what felt right, what felt wrong.
+1. [Ask to become a tester](../../issues/new?template=become-a-tester.yml). You need a free GitHub account.
+2. Once you're approved you'll get a GitHub invitation to the testers' repo, where the builds are. Accept it from
+   your email or [your notifications](https://github.com/notifications).
+3. Install the build as its notes say, and **start a new save.** He can die, for good on that save, and a test
+   build can have bugs. Do not try it on a run you care about.
+4. Play. Then [file a test report](../../issues/new?template=test-report.yml): what felt right, what felt wrong.
 
 Short reports are welcome. "He kept walking into the stove in the Camp Office" is a good report.
 
