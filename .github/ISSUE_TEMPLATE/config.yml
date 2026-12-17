@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and chat
+    url: https://github.com/dfinlen/sitka/discussions
+    about: Ask a question, share a moment with him, or talk an idea over before filing it.
+  - name: The teaser
+    url: https://claude.ai/artifact/TjScJeXEmv1zt3AjpbZ6wB
+    about: What Sitka is and what he does.

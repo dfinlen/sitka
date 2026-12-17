@@ -1,0 +1,34 @@
+name: Idea
+description: Something you would love him to do.
+title: "[Idea] "
+labels: ["idea", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The best ideas are things a real dog does. One idea per issue, please; to talk one over first, use Discussions.
+  - type: textarea
+    id: what
+    attributes:
+      label: What should he do?
+      placeholder: When I come back in from a blizzard he shakes the snow off right next to me, and I get a little wetter.
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When, and where?
+      description: What sets it off? Indoors or out, any weather, any time?
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter to you?
+      description: A dog you knew, a moment you want to feel in the game, something that feels missing.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Sitka's rules
+      description: He is built by these. An idea that breaks one will be declined.
+      options:
+        - label: Only a dog's own sounds (no speech, no music); he never attacks you; an injury shows but never gore; nothing supernatural.
+          required: true

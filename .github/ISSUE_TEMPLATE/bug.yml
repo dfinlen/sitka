@@ -1,0 +1,66 @@
+name: Bug
+description: Something Sitka did wrong, or the game broke with the mod on.
+title: "[Bug] "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. One bug per report, please. The log matters most: attach `MelonLoader\Latest.log` from your game folder.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did he do (or not do)? What did you expect?
+      placeholder: He walked into the stove at the Camp Office and stayed stuck in it. I expected him to lie down by it.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be made to happen again?
+      description: What were you and he doing just before? Leave it blank if you don't know.
+      placeholder: |
+        1. Came into the Camp Office with him following
+        2. Lit the stove
+        3. He walked toward it and got stuck
+  - type: input
+    id: build
+    attributes:
+      label: Sitka build
+      description: The release name from the Releases page.
+      placeholder: test-2027-01-05
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Game mode
+      options:
+        - Survival, Pilgrim
+        - Survival, Voyageur
+        - Survival, Stalker
+        - Survival, Interloper
+        - Survival, Misery
+        - Survival, Custom
+        - Wintermute (story)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Region and place
+      placeholder: Mystery Lake, Camp Office
+  - type: input
+    id: mods
+    attributes:
+      label: Other mods installed
+      placeholder: None
+  - type: textarea
+    id: log
+    attributes:
+      label: Log and screenshots
+      description: Drag `MelonLoader\Latest.log` here, and any screenshots or a short video. Check the log for anything private first (it can show your Windows user name).
+    validations:
+      required: true

@@ -1,0 +1,55 @@
+name: Test report
+description: You played a test build. Tell us how he felt.
+title: "[Test] "
+labels: ["test report", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing. Short is fine. Put each real bug in its own Bug report too, if you can.
+  - type: input
+    id: build
+    attributes:
+      label: Sitka build
+      placeholder: test-2027-01-05
+    validations:
+      required: true
+  - type: input
+    id: played
+    attributes:
+      label: What you played
+      description: Game mode, regions, roughly how many in-game days.
+      placeholder: Voyageur, Mystery Lake and Forlorn Muskeg, about 8 days
+    validations:
+      required: true
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: What you saw
+      options:
+        - label: Finding him, and his first visits
+        - label: His story and the things you find
+        - label: Following, scouting, resting indoors
+        - label: Feeding, water, his needs and health
+        - label: Predators near him or you
+        - label: Fetch, sticks, rabbits, play
+        - label: The sled
+        - label: His ledger
+        - label: Weather, snow, the aurora
+  - type: textarea
+    id: right
+    attributes:
+      label: What felt right
+      description: The moments he felt like a real dog.
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What felt wrong
+      description: Anything odd, annoying, broken or fake. Where it happened helps.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log and screenshots
+      description: Drag `MelonLoader\Latest.log` here. Check it for anything private first.
