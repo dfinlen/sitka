@@ -26,8 +26,9 @@ He is built by a few rules, so ideas that break them will be declined:
 - A real dog: nothing supernatural, and he never narrates.
 
 ## Want to test?
-Test builds are on the [Releases](../../releases) page, marked as pre-releases. Each one says what is new, what
-to try, and how to install it.
+For now Sitka is out only as **test builds, for testers**: people willing to play on a new save and report back.
+There is no release to play for fun yet. Test builds are on the [Releases](../../releases) page, marked as
+pre-releases. Each one says what is new, what to try, and how to install it.
 
 1. Read the release notes and install the build as they say.
 2. **Start a new save.** He can die, for good on that save, and a test build can have bugs. Do not try it on a run
