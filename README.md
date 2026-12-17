@@ -7,6 +7,8 @@ ideas and test builds. The mod's code is developed elsewhere; this repo holds no
 
 **See what he does:** [the teaser](https://claude.ai/artifact/TjScJeXEmv1zt3AjpbZ6wB)
 
+**What's not done yet, and where you can help:** [the roadmap](ROADMAP.md)
+
 ## Found a bug?
 [Report a bug](../../issues/new?template=bug.yml). Say which build you were on, what happened, and attach
 `MelonLoader\Latest.log` from your game folder. A log turns a mystery into a fix.
