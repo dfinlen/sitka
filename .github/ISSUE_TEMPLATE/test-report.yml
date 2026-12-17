@@ -51,5 +51,5 @@ body:
   - type: textarea
     id: log
     attributes:
-      label: Log and screenshots
-      description: Drag `MelonLoader\Latest.log` here. Check it for anything private first.
+      label: Log, Checks answers and screenshots
+      description: Drag `MelonLoader\Latest.log` here, and `UserData\WhiteFang\checks-answers.txt` if you answered checks in the test menu (Shift+F9). Check them for anything private first.

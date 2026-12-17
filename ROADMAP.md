@@ -15,7 +15,8 @@ test builds go out.
 
 ## On hold
 - **Steep ground:** jumping up and down slopes, ledges and cliffs. If he gets stuck he is moved to you, out of sight.
-- **Fights with bears and cougars.** Wolves first; the bigger predators come later.
+- **Fights with bears and cougars.** He drives them off today, but it is rough and hardly tried, and work on it
+  waits behind the wolves. You can turn it off in Mod Settings.
 
 ## Open questions
 - **After he dies, what should happen on that save?** Today, nothing: no other dog comes. Tell us what you think in
