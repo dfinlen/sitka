@@ -46,4 +46,8 @@ Every new issue starts as **needs triage**. Once it is read it is marked **confi
 Your log can include your Windows user name in file paths. Look it over before you attach it, and blank out
 anything you would rather not share.
 
+## Licence
+Sitka is free to play. Please do not re-upload him, sell him or reuse his parts without asking:
+[the licence](LICENSE.md).
+
 Sitka is a fan-made mod. It is not made or endorsed by Hinterland.
