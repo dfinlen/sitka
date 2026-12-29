@@ -46,6 +46,10 @@ Every new issue starts as **needs triage**. Once it is read it is marked **confi
 Your log can include your Windows user name in file paths. Look it over before you attach it, and blank out
 anything you would rather not share.
 
+## Buy me a coffee
+Sitka is free, and he stays free. If you'd like to say thanks anyway, there is
+[a tip jar on Ko-fi](https://ko-fi.com/sitkamod). It is never expected, always appreciated, and it buys no extras.
+
 ## Licence
 Sitka is free to play. Please do not re-upload him, sell him or reuse his parts without asking:
 [the licence](LICENSE.md).
